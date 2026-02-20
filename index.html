@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Todo List</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Todo List</h1>
+	<p class="author">Aldea Phalosa</p>
+
+    <!-- FORM INPUT -->
+    <div class="form-control">
+      <input 
+        type="text" 
+        id="taskInput" 
+        placeholder="Add a todo..."
+      >
+
+      <input 
+        type="date" 
+        id="dateInput"
+      >
+
+      <button 
+        class="btn btn-primary" 
+        id="addBtn"
+      >
+        +
+      </button>
+    </div>
+
+    <!-- ERROR MESSAGE -->
+    <p id="errorMsg" class="error"></p>
+
+    <!-- ACTION BUTTONS -->
+    <div class="actions-bar">
+      <button 
+        class="btn btn-secondary" 
+        id="filterBtn"
+      >
+        FILTER
+      </button>
+
+      <button 
+        class="btn btn-danger" 
+        id="deleteAllBtn"
+      >
+        DELETE ALL
+      </button>
+    </div>
+
+    <!-- TABLE -->
+    <table>
+      <thead>
+        <tr>
+          <th>Task</th>
+          <th>Due Date</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+
+      <tbody id="taskTable">
+        <tr>
+          <td colspan="4" class="no-task">
+            No task found
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+  </div>
+
+  <!-- JAVASCRIPT -->
+  <script src="js/script.js"></script>
+
+</body>
+</html>
